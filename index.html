@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Confession to You</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Welcome Page -->
+        <div id="welcome-page" class="page active">
+            <div class="welcome-content">
+                <h1 class="title">My Confession</h1>
+                <p class="subtitle">A special message for someone very dear to me</p>
+                <button class="start-btn" onclick="startConfession()">Start Reading</button>
+            </div>
+        </div>
+
+        <!-- Love Language Questions Page -->
+        <div id="questions-page" class="page">
+            <div class="questions-content">
+                <h2 class="page-title">Let's Talk About Love</h2>
+                <div class="questions-container">
+                    <div class="question-item">
+                        <h3>What's your love language?</h3>
+                        <div class="options">
+                            <button class="option-btn" onclick="selectOption(this)">Words of Affirmation</button>
+                            <button class="option-btn" onclick="selectOption(this)">Acts of Service</button>
+                            <button class="option-btn" onclick="selectOption(this)">Receiving Gifts</button>
+                            <button class="option-btn" onclick="selectOption(this)">Quality Time</button>
+                            <button class="option-btn" onclick="selectOption(this)">Physical Touch</button>
+                        </div>
+                    </div>
+
+                    <div class="question-item">
+                        <h3>What makes you feel most loved?</h3>
+                        <div class="options">
+                            <button class="option-btn" onclick="selectOption(this)">Hearing "I love you"</button>
+                            <button class="option-btn" onclick="selectOption(this)">Getting help with tasks</button>
+                            <button class="option-btn" onclick="selectOption(this)">Surprise gifts</button>
+                            <button class="option-btn" onclick="selectOption(this)">Undivided attention</button>
+                            <button class="option-btn" onclick="selectOption(this)">Hugs and cuddles</button>
+                        </div>
+                    </div>
+
+                    <div class="question-item">
+                        <h3>How do you prefer to show love?</h3>
+                        <div class="options">
+                            <button class="option-btn" onclick="selectOption(this)">Saying sweet things</button>
+                            <button class="option-btn" onclick="selectOption(this)">Doing things for them</button>
+                            <button class="option-btn" onclick="selectOption(this)">Buying thoughtful gifts</button>
+                            <button class="option-btn" onclick="selectOption(this)">Spending time together</button>
+                            <button class="option-btn" onclick="selectOption(this)">Physical affection</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Picture Frames -->
+                <div class="picture-frames">
+                    <div class="frame">
+                        <img src="front 1.jfif" alt="Our Photo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 7px;">
+                    </div>
+                    <div class="frame">
+                        <img src="front 2.jfif" alt="Our Photo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 7px;">
+                    </div>
+                </div>
+
+                <button class="continue-btn" onclick="showLoveQuestion()" disabled>Continue</button>
+            </div>
+        </div>
+
+        <!-- Do You Love Me Question Page -->
+        <div id="love-question-page" class="page">
+            <div class="love-question-content">
+                <h2 class="page-title">Now, the most important question...</h2>
+                <div class="heart-container">
+                    <div class="heart">💖</div>
+                </div>
+                <h3 class="love-question">Do you love me?</h3>
+                <div class="love-buttons">
+                    <button class="yes-btn" onclick="showLoveMessage()">Yes ❤️</button>
+                    <button class="no-btn" id="no-btn" onclick="moveNoButton()">No</button>
+                </div>
+                <!-- Picture that shows when clicking No -->
+                <div id="no-picture" class="no-picture" style="display: none;">
+                    <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=300&h=200&fit=crop&crop=face" alt="Love Picture" style="width: 300px; height: 200px; object-fit: cover; border-radius: 15px; box-shadow: 0 8px 25px rgba(0,0,0,0.3);">
+                </div>
+            </div>
+        </div>
+
+        <!-- Love Message Page -->
+        <div id="love-message-page" class="page">
+            <div class="love-message-content">
+                <h2 class="page-title">My Love Letter to You</h2>
+                
+                <!-- Photo Frame -->
+                <div class="love-photo-frame">
+                    <img src="pic 10.jfif" alt="Our Love Photo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 10px;">
+                </div>
+                
+                <div class="message-container">
+                    <div class="message">
+                        <p>My dearest, Love</p>
+                        <p>From the moment I met you, my world has been filled with colors I never knew existed. Your smile is like sunshine breaking through the clouds, and your laugh is the most beautiful melody I've ever heard. Every time I see you, my heart skips a beat, and I find myself falling in love with you all over again. You have this incredible ability to make even the darkest days feel bright and hopeful, and I am endlessly grateful for the light you bring into my life.</p>
+                        <div class="paragraph-image">
+                            <img src="pic 1.jfif" alt="Love 1">
+                        </div>
+                        
+                        <p>Every day with you feels like a gift that I never want to end. The way you care for others, your kindness that knows no bounds, your strength that inspires everyone around you, and your beautiful heart that sees the good in everything - these are just a few of the countless reasons why I love you so deeply. You have this amazing way of making everyone feel special and valued, and I feel so lucky to be one of those people you've chosen to love and care for.</p>
+                        <div class="paragraph-image">
+                            <img src="pic 8.jfif" alt="Love 2">
+                        </div>
+                        
+                        <p>You've taught me what it means to love unconditionally, to be patient even when things get tough, and to see the beauty in the little moments we share together. Even when we have our disagreements and arguments, my love for you never wavers. Bisag permi ta nag away, love japon taka, wala ma tandog akong paghigugma saimoa. No matter how many times we fight or disagree, my love for you remains constant and unwavering. It's like a flame that never goes out, no matter how strong the winds of our arguments blow.</p>
+                        <div class="paragraph-image">
+                            <img src="pic 11.jfif" alt="Love 3">
+                        </div>
+                        
+                        <p>I love how you make me feel when I'm with you - safe, happy, and like I can be completely myself without any fear of judgment. I love your dreams, your ambitions, and the way you light up when you talk about the things you're passionate about. Your enthusiasm is contagious, and I find myself getting excited about things I never cared about before, just because you care about them. That's the power of your love - it makes me want to be a better person, to support your dreams, and to grow alongside you.</p>
+                        <div class="paragraph-image">
+                            <img src="pic 2.jfif" alt="Love 4">
+                        </div>
+                        
+                        <p>Our relationship isn't perfect, and we both know that. We argue, we disagree, we get frustrated with each other sometimes. But here's the beautiful thing - even in those moments of anger and frustration, even when we're not talking to each other, my heart still beats for you. The love I have for you is so deep and so real that it transcends our petty arguments and temporary disagreements. It's a love that's been tested by time, by distance, by misunderstandings, and it has only grown stronger.</p>
+                        <div class="paragraph-image">
+                            <img src="pic 4.jfif" alt="Love 5">
+                        </div>
+                        
+                        <p>Thank you for being you, for being in my life, and for making every day brighter just by being in it. Thank you for loving me despite my flaws, for accepting me as I am, and for choosing to stay even when things get difficult. Thank you for the laughter, the tears, the arguments, and the make-ups. Thank you for being my partner in this crazy journey called life.</p>
+                        <div class="paragraph-image">
+                            <img src="pic 9.jfif" alt="Love 6">
+                        </div>
+                        
+                        <p>I want to apologize for not being the perfect boyfriend, I know I make mistakes, I'm still learning, and I'm not always the partner you deserve. But here's the beautiful thing about us: we're still kids at heart, with so much growing to do together, so many dreams to chase, and countless adventures waiting for us. I promise to keep growing, to keep learning how to love you better each day, and most importantly, I want to grow old with you , to see your laugh lines deepen, to hold your hand when it's wrinkled with time, and to love you through every season of life, because you're not just my girlfriend, you're my forever, i love u so much my love.</p>
+                        <div class="paragraph-image">
+                            <img src="pic 10.jfif" alt="Love 7">
+                        </div>
+                        
+                        <p>With all my love,</p>
+                        <p class="signature">Your Boyfriend, syempre me, Clark Cyril Ayawan 💕</p>
+                    </div>
+                </div>
+                <button class="restart-btn" onclick="restartConfession()">Read Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
